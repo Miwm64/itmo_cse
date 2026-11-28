@@ -5,3 +5,9 @@
 [submodule "programming/lab5/programming_lab5_8"]
     path = programming/lab5/programming_lab5_8
     url = https://github.com/Miwm64/programming_lab5_8
+[submodule "web/lab1"]
+	path = web/lab1
+	url = https://github.com/Miwm64/web_labs_1_2.git
+[submodule "web/lab2"]
+	path = web/lab2
+	url = https://github.com/Miwm64/web_labs_1_2.git
