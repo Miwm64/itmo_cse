@@ -11,3 +11,6 @@
 [submodule "web/lab2"]
 	path = web/lab2
 	url = https://github.com/Miwm64/web_labs_1_2.git
+[submodule "web/lab3"]
+	path = web/lab3
+	url = git@github.com:Miwm64/web_lab3.git
